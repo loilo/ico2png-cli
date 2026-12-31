@@ -152,13 +152,12 @@ get-caller-file@^2.0.5:
   version "2.0.5"
   resolved "https://registry.yarnpkg.com/get-caller-file/-/get-caller-file-2.0.5.tgz#4f94412a82db32f36e3b0b9741f8a97feb031f7e"
 
-glob@^14.0.6:
-  version "14.0.6"
-  resolved "https://registry.yarnpkg.com/glob/-/glob-14.0.6.tgz#40f3f37b4bbd06ad274ba87be801b59dcea71164"
+glob@^15.0.14:
+  version "15.0.14"
+  resolved "https://registry.yarnpkg.com/glob/-/glob-15.0.14.tgz#334db03dabc19aad2046b582de9b3302373c2223"
   dependencies:
-    minimatch "^11.0.5"
-    minipass "^7.1.3"
-    path-scurry "^3.0.0"
+    minimatch "^11.0.26"
+    path-scurry "^4.1.5"
 
 has-ansi@^2.0.0:
   version "2.0.0"
@@ -189,11 +188,7 @@ jpeg-js@^0.4.4:
   version "0.4.4"
   resolved "https://registry.yarnpkg.com/jpeg-js/-/jpeg-js-0.4.4.tgz#a9f1c6f1f9f0fa80cdb3484ed9635054d28936aa"
 
-lru-cache@^11.0.0:
-  version "11.2.6"
-  resolved "https://registry.yarnpkg.com/lru-cache/-/lru-cache-11.2.6.tgz#356bf8a29e88a7a2945507b31f6429a65a192c58"
-
-minimatch@^11.0.5:
+minimatch@^11.0.26:
   version "11.0.31"
   resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.31.tgz#0ed6471cfdd89d4ea5cf999582a5f8fc65d6ca76"
   dependencies:
@@ -203,10 +198,6 @@ minimatch@^11.0.5:
 minimist@^1.2.6:
   version "1.2.7"
   resolved "https://registry.yarnpkg.com/minimist/-/minimist-1.2.7.tgz#daa1c4d91f507390437c6a8bc01078e7000c4d18"
-
-minipass@^7.1.2, minipass@^7.1.3:
-  version "7.1.3"
-  resolved "https://registry.yarnpkg.com/minipass/-/minipass-7.1.3.tgz#79389b4eb1bb2d003a9bba87d492f2bd37bdc65b"
 
 mkdirp@^0.5.1:
   version "0.5.6"
@@ -218,12 +209,9 @@ ms@^2.1.3:
   version "2.1.3"
   resolved "https://registry.yarnpkg.com/ms/-/ms-2.1.3.tgz#574c8138ce1d2b5861f0b44579dbadd60c6615b2"
 
-path-scurry@^3.0.0:
-  version "3.0.3"
-  resolved "https://registry.yarnpkg.com/path-scurry/-/path-scurry-3.0.3.tgz#c62767ea4ee5ed008105041b93586d4df7f288b6"
-  dependencies:
-    lru-cache "^11.0.0"
-    minipass "^7.1.2"
+path-scurry@^4.1.5:
+  version "4.1.8"
+  resolved "https://registry.yarnpkg.com/path-scurry/-/path-scurry-4.1.8.tgz#d8f4b39a092bc8dbd3000c635a2fbb56bbf20464"
 
 pngjs@^7.0.0:
   version "7.0.0"
